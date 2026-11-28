@@ -5,21 +5,22 @@
     "CRWD",
     "AMD",
     "MSFT",
-    "SPOT"
+    "SPOT",
+    "PLTR",
+    "META",
+    "TSLA"
   ],
   "Losers": [
-    "PLTR",
     "NVDA",
     "MU",
     "GOOGL",
-    "META",
     "ORCL",
     "AVGO",
-    "NFLX",
-    "TSLA"
+    "NFLX"
   ],
   "Momentum": [
     "ANT",
-    "LLY"
+    "APP",
+    "QCOM"
   ]
 }
