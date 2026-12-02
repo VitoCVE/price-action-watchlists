@@ -9,13 +9,6 @@
       ]
     },
     {
-      "ticker": "AES",
-      "tags": [
-        "M&A"
-      ],
-      "description": "The take-private closed before the open at $15.00 cash per share."
-    },
-    {
       "ticker": "AI",
       "tags": [
         "Earnings Today"
@@ -74,7 +67,7 @@
       "tags": [
         "Pricing"
       ],
-      "description": "Helus Pharma priced 15.625 million primary common shares at $8.00."
+      "description": "Primary follow-on: Helus Pharma priced 15.625 million newly issued common shares at $8.00, for $125 million gross."
     },
     {
       "ticker": "HRL",
@@ -144,13 +137,6 @@
       "tags": [
         "Earnings Tomorrow"
       ]
-    },
-    {
-      "ticker": "TECH",
-      "tags": [
-        "M&A"
-      ],
-      "description": "The $73.00 cash merger closed and shares ceased trading before the Nasdaq open."
     }
   ]
 }
