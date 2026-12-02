@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "session_date": "2026-12-02",
+  "tickers": [
+    {
+      "ticker": "AEO",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "AES",
+      "tags": [
+        "M&A"
+      ],
+      "description": "The take-private closed before the open at $15.00 cash per share."
+    },
+    {
+      "ticker": "AI",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "AOUT",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "BBW",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "BF.A",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "BF.B",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "CM",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "DSGX",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "FIVE",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "HELP",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Helus Pharma priced 15.625 million primary common shares at $8.00."
+    },
+    {
+      "ticker": "HRL",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "INN",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Summit Hotel Properties priced 24 million primary common shares at $6.55."
+    },
+    {
+      "ticker": "INR",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "NYSE Class A shares trade under the same ticker after the Up-C reorganization; the CUSIP changed to 45784V108."
+    },
+    {
+      "ticker": "LFTO",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "A selling stockholder priced 7 million shares at $23.50, alongside a $20 million issuer repurchase."
+    },
+    {
+      "ticker": "NTSK",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PHR",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PVH",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "RY",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "SAIC",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "TD",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "TECH",
+      "tags": [
+        "M&A"
+      ],
+      "description": "The $73.00 cash merger closed and shares ceased trading before the Nasdaq open."
+    }
+  ]
+}
