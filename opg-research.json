@@ -5,6 +5,25 @@
     {
       "cutoff_et": "06:00",
       "tickers": []
+    },
+    {
+      "cutoff_et": "08:00",
+      "tickers": [
+        {
+          "ticker": "BIIB",
+          "tags": [
+            "clinical_readout_gap_up"
+          ],
+          "description": "Phase 3 litifilimab: AMETHYST met its primary and key secondary endpoints in cutaneous lupus; both TOPAZ trials missed their primary endpoints in systemic lupus."
+        },
+        {
+          "ticker": "CNM",
+          "tags": [
+            "cash_merger"
+          ],
+          "description": "Core & Main signed a $2.05B cash acquisition of privately held Harrington Process Solutions; closing is expected in Q1 2027."
+        }
+      ]
     }
   ]
 }
