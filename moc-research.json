@@ -1,141 +1,173 @@
 {
   "version": 1,
-  "session_date": "2026-12-02",
+  "session_date": "2026-12-03",
   "tickers": [
     {
-      "ticker": "AEO",
+      "ticker": "AGX",
       "tags": [
         "Earnings Today"
       ]
     },
     {
-      "ticker": "AI",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "AOUT",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "BBW",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "BF.A",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "BF.B",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "CM",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "DSGX",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "FIVE",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "HELP",
+      "ticker": "ANTX",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: Helus Pharma priced 15.625 million newly issued common shares at $8.00, for $125 million gross."
+      "description": "Primary follow-on: 6,042,887 new common shares at $5.13 plus 1,754,388 pre-funded warrants at $5.12999; $40 million gross."
     },
     {
-      "ticker": "HRL",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "INN",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Summit Hotel Properties priced 24 million primary common shares at $6.55."
-    },
-    {
-      "ticker": "INR",
+      "ticker": "BN",
       "tags": [
         "Corporate Action"
       ],
-      "description": "NYSE Class A shares trade under the same ticker after the Up-C reorganization; the CUSIP changed to 45784V108."
+      "description": "Successor Brookfield Corporation Ltd. Class A shares begin NYSE trading under the same BN ticker following the completed reorganization."
     },
     {
-      "ticker": "LFTO",
+      "ticker": "CBIO",
       "tags": [
         "Pricing"
       ],
-      "description": "A selling stockholder priced 7 million shares at $23.50, alongside a $20 million issuer repurchase."
+      "description": "Primary follow-on: 11,363,637 new ordinary shares at $22.00 for approximately $250 million gross; expected to close December 4."
     },
     {
-      "ticker": "NTSK",
+      "ticker": "CHPT",
       "tags": [
         "Earnings Today"
       ]
     },
     {
-      "ticker": "PHR",
+      "ticker": "CMCM",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "COO",
       "tags": [
         "Earnings Today"
       ]
     },
     {
-      "ticker": "PVH",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "RY",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "SAIC",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "SNOW",
+      "ticker": "CURV",
       "tags": [
         "Earnings Today"
       ]
     },
     {
-      "ticker": "TD",
+      "ticker": "DOCU",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "ELRY",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq common stock effective December 3 after the completed Elroy Air and Inflection Point VII combination; not an IPO."
+    },
+    {
+      "ticker": "GWRE",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "IDT",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "IOT",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "JFIN",
       "tags": [
         "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "LX",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PATH",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PD",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "RKT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "S&P 500 addition effective before the December 4 open; mapped to the December 3 closing auction."
+    },
+    {
+      "ticker": "S",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "SUPA",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Super League Enterprise common stock changes from SLE to SUPA effective December 3 after a completed change of control; CUSIP unchanged."
+    },
+    {
+      "ticker": "SWBI",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "TPCS",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "TTAN",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "ULTA",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "VEEV",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "WLTH",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "ZUMZ",
+      "tags": [
+        "Earnings Today"
       ]
     }
   ]
