@@ -1,174 +1,62 @@
 {
   "version": 1,
-  "session_date": "2026-12-03",
+  "session_date": "2026-12-04",
   "tickers": [
     {
-      "ticker": "AGX",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "ANTX",
+      "ticker": "BCTX",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 6,042,887 new common shares at $5.13 plus 1,754,388 pre-funded warrants at $5.12999; $40 million gross."
+      "description": "Primary follow-on: 3.2 million new common shares at $2.00; $6.4 million gross. First full session after pricing; closing expected Dec 7."
     },
     {
-      "ticker": "BN",
+      "ticker": "BV",
       "tags": [
-        "Corporate Action"
+        "Pricing"
       ],
-      "description": "Successor Brookfield Corporation Ltd. Class A shares begin NYSE trading under the same BN ticker following the completed reorganization."
+      "description": "Secondary: 21,533,123 existing shares at $9.10, including 10 million for issuer repurchase. Closing expected Dec 9."
     },
     {
       "ticker": "CBIO",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 11,363,637 new ordinary shares at $22.00 for approximately $250 million gross; expected to close December 4."
+      "description": "Primary follow-on: 11,363,637 new ordinary shares at $22.00 plus 1,704,545 under the exercised option. Closing expected Dec 4."
     },
     {
-      "ticker": "CHPT",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "CMCM",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "COO",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "CURV",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "DOCU",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "ELRY",
+      "ticker": "FDVS",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq common stock effective December 3 after the completed Elroy Air and Inflection Point VII combination; not an IPO."
+      "description": "Foodverse Class A ordinary shares replaced CCHH on Nasdaq Dec 4 after a 1-for-3 reverse split and a domicile and CUSIP change."
     },
     {
-      "ticker": "GWRE",
+      "ticker": "INGM",
       "tags": [
-        "Earnings Today"
-      ]
+        "Pricing"
+      ],
+      "description": "Secondary: 12.9 million existing common shares at $26.85, including 900,000 for issuer repurchase. Closing expected Dec 7."
     },
     {
-      "ticker": "IDT",
+      "ticker": "JCAP",
       "tags": [
-        "Earnings Today"
-      ]
+        "Pricing"
+      ],
+      "description": "Secondary: 6 million existing common shares at $19.25, including 1 million for issuer repurchase. Delivery expected Dec 4."
     },
     {
-      "ticker": "IOT",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "JFIN",
+      "ticker": "MOMO",
       "tags": [
         "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "LX",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "PATH",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "PD",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "RKT",
-      "tags": [
-        "Index Change"
       ],
-      "description": "S&P 500 addition effective before the December 4 open; mapped to the December 3 closing auction."
+      "description": "Hello Group schedules Q3 results for Dec 7 before the U.S. open."
     },
     {
-      "ticker": "S",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "SUPA",
+      "ticker": "OPRA",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Super League Enterprise common stock changes from SLE to SUPA effective December 3 after a completed change of control; CUSIP unchanged."
-    },
-    {
-      "ticker": "SWBI",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "TPCS",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "TTAN",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "ULTA",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "VEEV",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "WLTH",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "ZUMZ",
-      "tags": [
-        "Earnings Today"
-      ]
+      "description": "Last scheduled Nasdaq close for ADSs. A 1-for-1 exchange into ordinary shares is scheduled Dec 7, retaining OPRA."
     }
   ]
 }
