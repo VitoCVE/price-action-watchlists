@@ -1,27 +1,16 @@
 {
   "version": 1,
-  "session_date": "2026-12-03",
+  "session_date": "2026-12-04",
   "updates": [
     {
       "cutoff_et": "06:00",
-      "tickers": []
-    },
-    {
-      "cutoff_et": "08:00",
       "tickers": [
         {
-          "ticker": "BIIB",
+          "ticker": "AZN",
           "tags": [
             "clinical_readout_gap_up"
           ],
-          "description": "Phase 3 litifilimab: AMETHYST met its primary and key secondary endpoints in cutaneous lupus; both TOPAZ trials missed their primary endpoints in systemic lupus."
-        },
-        {
-          "ticker": "CNM",
-          "tags": [
-            "cash_merger"
-          ],
-          "description": "Core & Main signed a $2.05B cash acquisition of privately held Harrington Process Solutions; closing is expected in Q1 2027."
+          "description": "AstraZeneca released exploratory five-year Phase 3 FLAURA2 follow-up showing a 28% lower risk of death with Tagrisso plus chemotherapy versus Tagrisso alone."
         }
       ]
     }
