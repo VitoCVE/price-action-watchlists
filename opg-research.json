@@ -1,18 +1,10 @@
 {
   "version": 1,
-  "session_date": "2026-12-04",
+  "session_date": "2026-12-07",
   "updates": [
     {
       "cutoff_et": "06:00",
-      "tickers": [
-        {
-          "ticker": "AZN",
-          "tags": [
-            "clinical_readout_gap_up"
-          ],
-          "description": "AstraZeneca released exploratory five-year Phase 3 FLAURA2 follow-up showing a 28% lower risk of death with Tagrisso plus chemotherapy versus Tagrisso alone."
-        }
-      ]
+      "tickers": []
     }
   ]
 }
