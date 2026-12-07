@@ -24,6 +24,18 @@
           "description": "New long-term data from the Phase 2 BREAKTHROUGH open-label extension showed sustained seizure reductions."
         }
       ]
+    },
+    {
+      "cutoff_et": "08:00",
+      "tickers": [
+        {
+          "ticker": "BKV",
+          "tags": [
+            "cash_merger"
+          ],
+          "description": "BKV signed a $2.0 billion cash deal for SM Energy's Eagle Ford assets, slightly above BKV's prior-close equity value. A $475 million equity offering was launched but not priced by cutoff."
+        }
+      ]
     }
   ]
 }
