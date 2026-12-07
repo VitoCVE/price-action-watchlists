@@ -5,6 +5,25 @@
     {
       "cutoff_et": "06:00",
       "tickers": []
+    },
+    {
+      "cutoff_et": "07:00",
+      "tickers": [
+        {
+          "ticker": "LLY",
+          "tags": [
+            "clinical_readout_gap_up"
+          ],
+          "description": "Phase 3 TRIUMPH-5 head-to-head topline showed greater weight loss with retatrutide than with Zepbound."
+        },
+        {
+          "ticker": "DRUG",
+          "tags": [
+            "clinical_readout_gap_up"
+          ],
+          "description": "New long-term data from the Phase 2 BREAKTHROUGH open-label extension showed sustained seizure reductions."
+        }
+      ]
     }
   ]
 }
