@@ -1,195 +1,181 @@
 {
   "version": 1,
-  "session_date": "2026-12-07",
+  "session_date": "2026-12-08",
   "tickers": [
     {
-      "ticker": "ABTS",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-22 reverse split and new CUSIP effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "ASO",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Academy Sports + Outdoors schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "AZO",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "AutoZone schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "CIGL",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-15 reverse split of Class A ordinary shares effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "CNM",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Core & Main schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "CRWV",
+      "ticker": "ALH",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 7M Class A shares plus 43M pre-funded warrants in $60 packages, each with a detachable $95 warrant; ~$3B gross."
+      "description": "Secondary follow-on: 14M selling-holder common shares, with 1.4M shares allocated to issuer repurchase; no fixed public resale price disclosed."
     },
     {
-      "ticker": "DBI",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Designer Brands schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "FRSX",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Dec 7 ADS ratio change from 1 per 90 to 1 per 900 ordinary shares; equivalent to a 1-for-10 ADS reverse split."
-    },
-    {
-      "ticker": "GIII",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "G-III Apparel schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "IP",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Dec 7 ex-distribution: 0.359357 SMDS ADS per IP common share. NYSE corporate-action halt lifted at 09:30:25 ET."
-    },
-    {
-      "ticker": "LABT",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-17.5 reverse split and new CUSIP effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "NXTT",
+      "ticker": "ALXO",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary registered direct: 12.07M new common shares at $5.24; ~$63.25M gross."
+      "description": "Primary follow-on: 13.22M new common shares at $1.43 and 32.25M pre-funded warrants at $1.429 plus $0.001 exercise, about $65M gross."
     },
     {
-      "ticker": "ODC",
+      "ticker": "APRE",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-8 reverse split and new CUSIP effective Dec 8 on Nasdaq."
+    },
+    {
+      "ticker": "AVAV",
       "tags": [
         "Earnings Today"
       ],
-      "description": "Oil-Dri schedules results for Dec 7 after the U.S. close."
+      "description": "AeroVironment schedules results after the Dec 8 U.S. close."
     },
     {
-      "ticker": "OLLI",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Ollie’s schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "OPNW",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-10 reverse split and new CUSIP effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "OPRA",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq ADSs replaced by ordinary shares 1-for-1 effective Dec 7; OPRA retained."
-    },
-    {
-      "ticker": "SAIL",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "SailPoint schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "SITM",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "3-for-1 forward split on Nasdaq; ex-distribution and split-adjusted trading Dec 7."
-    },
-    {
-      "ticker": "SMDS",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "DS Smith spin-off ADS debut on NYSE Dec 7; initial new-security halt lifted at 09:53:30 ET. Not an IPO."
-    },
-    {
-      "ticker": "SUNB",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Sunbelt Rentals schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "THO",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "THOR Industries schedules results for Dec 8 before the U.S. open."
-    },
-    {
-      "ticker": "TOL",
+      "ticker": "BNED",
       "tags": [
         "Earnings Today"
       ],
-      "description": "Toll Brothers schedules results for Dec 7 after the U.S. close."
+      "description": "Barnes & Noble Education schedules results after the Dec 8 U.S. close; conference call is Dec 9."
     },
     {
-      "ticker": "UNFI",
+      "ticker": "BRZE",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Braze schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "CASY",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Casey's schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "CGNT",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "United Natural Foods schedules results for Dec 8 before the U.S. open."
+      "description": "Cognyte schedules its Dec 9 earnings release before the 08:30 ET call."
     },
     {
-      "ticker": "VIVS",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-20 reverse split and new CUSIP effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "VWAV",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-200 reverse split and new CUSIP effective Dec 7 on Nasdaq."
-    },
-    {
-      "ticker": "YEXT",
+      "ticker": "CHWY",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "Yext schedules results for Dec 8 before the U.S. open."
+      "description": "Chewy schedules results before the Dec 9 U.S. open."
     },
     {
-      "ticker": "YMAT",
+      "ticker": "CPB",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Campbell's schedules its results for 07:15 ET Dec 9."
+    },
+    {
+      "ticker": "GLOO",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Gloo schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "JILL",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "J.Jill schedules results before the Dec 9 U.S. open."
+    },
+    {
+      "ticker": "KRSA",
       "tags": [
         "Corporate Action"
       ],
-      "description": "1-for-10 reverse split of Class A ordinary shares effective Dec 7 on Nasdaq."
+      "description": "Redomestication to the Cayman Islands; Nasdaq ordinary shares trade under the same ticker and a new CUSIP from Dec 8."
+    },
+    {
+      "ticker": "LTH",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Primary follow-on: 8.5M new common shares at $47.85, $406.725M gross; announced after the Dec 7 close."
+    },
+    {
+      "ticker": "MAMA",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Mama's Creations schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "MIND",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "MIND Technology schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "NAVN",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Navan schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "OMSW",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Ohmyswift Class A ordinary shares trade as OMSW rather than OMH from Dec 8 following renaming and redomiciliation."
+    },
+    {
+      "ticker": "PLAB",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Photronics schedules results before the Dec 9 U.S. open."
+    },
+    {
+      "ticker": "PPIH",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Perma-Pipe schedules results before the Dec 9 U.S. open."
+    },
+    {
+      "ticker": "RC",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-10 reverse split effective before the Dec 8 open."
+    },
+    {
+      "ticker": "SNPS",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Synopsys schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "WOOF",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Petco schedules results at approximately 16:00 ET Dec 8."
+    },
+    {
+      "ticker": "YQ",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "17 Education & Technology Group schedules results after the Dec 8 U.S. close."
+    },
+    {
+      "ticker": "ZYMX",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "JBDI Class A ordinary shares trade on Nasdaq as ZYMX from Dec 8."
     }
   ]
 }
