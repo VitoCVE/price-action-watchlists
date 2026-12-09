@@ -1,35 +1,30 @@
 {
   "version": 1,
-  "session_date": "2026-12-08",
+  "session_date": "2026-12-09",
   "updates": [
     {
       "cutoff_et": "06:00",
       "tickers": [
         {
-          "ticker": "NVO",
+          "ticker": "MOD",
           "tags": [
-            "clinical_readout_gap_up"
+            "cash_merger"
           ],
-          "description": "Novo Nordisk announced a new exploratory post-hoc analysis of Phase 3 STEP and STEP UP results on weight loss across menopausal stages, not a new pivotal topline readout."
-        }
-      ]
-    },
-    {
-      "cutoff_et": "08:00",
-      "tickers": [
+          "description": "Samsung agreed to acquire Modexus for $267.35 per share in cash, about $14.5B in equity value, with no financing condition and an expected mid-2027 close subject to approvals."
+        },
         {
-          "ticker": "ALXO",
+          "ticker": "ORA",
           "tags": [
             "pricing"
           ],
-          "description": "ALX Oncology priced an approximately $65M issuer follow-on at $1.43 per common share (13.22M shares plus pre-funded warrants for 32.25M shares) after releasing new ALX2004 Phase 1 data."
+          "description": "Ormat priced an upsized issuer offering of 7,117,438 shares at $84.30, about $600M gross, after announcing a geothermal development agreement with Oriah."
         },
         {
-          "ticker": "ARQT",
+          "ticker": "MWH",
           "tags": [
-            "clinical_readout_gap_up"
+            "pricing"
           ],
-          "description": "Arcutis reported Phase 2 open-label vitiligo results for roflumilast foam; 42.9% of 21 participants achieved at least a 50% improvement in facial vitiligo score at week 24."
+          "description": "SOLV Energy priced 10M shares at $27: 5.24M selling-holder shares and 4.76M new shares whose proceeds will buy existing holders' LLC interests."
         }
       ]
     }
