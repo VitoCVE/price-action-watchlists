@@ -1,181 +1,198 @@
 {
   "version": 1,
-  "session_date": "2026-12-08",
+  "session_date": "2026-12-09",
   "tickers": [
     {
-      "ticker": "ALH",
+      "ticker": "ADBE",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "ARXS",
       "tags": [
         "Pricing"
       ],
-      "description": "Secondary follow-on: 14M selling-holder common shares, with 1.4M shares allocated to issuer repurchase; no fixed public resale price disclosed."
+      "description": "Secondary follow-on: 17,110,011 selling-holder shares, including 3,846,153 for issuer repurchase at $50.18; $52 public price."
     },
     {
-      "ticker": "ALXO",
+      "ticker": "ASPN",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 13.22M new common shares at $1.43 and 32.25M pre-funded warrants at $1.429 plus $0.001 exercise, about $65M gross."
+      "description": "Primary follow-on: 11M new shares at $4.10, $45.1M gross; proceeds for debt repayment and operating needs."
     },
     {
-      "ticker": "APRE",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-8 reverse split and new CUSIP effective Dec 8 on Nasdaq."
-    },
-    {
-      "ticker": "AVAV",
+      "ticker": "ASYS",
       "tags": [
         "Earnings Today"
-      ],
-      "description": "AeroVironment schedules results after the Dec 8 U.S. close."
+      ]
     },
     {
-      "ticker": "BNED",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Barnes & Noble Education schedules results after the Dec 8 U.S. close; conference call is Dec 9."
-    },
-    {
-      "ticker": "BRZE",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Braze schedules results after the Dec 8 U.S. close."
-    },
-    {
-      "ticker": "CASY",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Casey's schedules results after the Dec 8 U.S. close."
-    },
-    {
-      "ticker": "CGNT",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Cognyte schedules its Dec 9 earnings release before the 08:30 ET call."
-    },
-    {
-      "ticker": "CHWY",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Chewy schedules results before the Dec 9 U.S. open."
-    },
-    {
-      "ticker": "CPB",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Campbell's schedules its results for 07:15 ET Dec 9."
-    },
-    {
-      "ticker": "GLOO",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Gloo schedules results after the Dec 8 U.S. close."
-    },
-    {
-      "ticker": "JILL",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "J.Jill schedules results before the Dec 9 U.S. open."
-    },
-    {
-      "ticker": "KRSA",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Redomestication to the Cayman Islands; Nasdaq ordinary shares trade under the same ticker and a new CUSIP from Dec 8."
-    },
-    {
-      "ticker": "LTH",
+      "ticker": "ATEN",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 8.5M new common shares at $47.85, $406.725M gross; announced after the Dec 7 close."
+      "description": "Primary registered direct: 2,857,143 new shares at $35, about $100M gross; separate from the December 3 offering."
     },
     {
-      "ticker": "MAMA",
+      "ticker": "AVGO",
       "tags": [
         "Earnings Today"
-      ],
-      "description": "Mama's Creations schedules results after the Dec 8 U.S. close."
+      ]
     },
     {
-      "ticker": "MIND",
+      "ticker": "BIRK",
       "tags": [
-        "Earnings Today"
-      ],
-      "description": "MIND Technology schedules results after the Dec 8 U.S. close."
+        "Earnings Tomorrow"
+      ]
     },
     {
-      "ticker": "NAVN",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Navan schedules results after the Dec 8 U.S. close."
-    },
-    {
-      "ticker": "OMSW",
+      "ticker": "BLNK",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Ohmyswift Class A ordinary shares trade as OMSW rather than OMH from Dec 8 following renaming and redomiciliation."
+      "description": "Now trades under the Blink Energy name; ticker unchanged. Reverse split scheduled separately for December 11."
     },
     {
-      "ticker": "PLAB",
+      "ticker": "CIEN",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "CULP",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "DAKT",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "DLHC",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "DLTH",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "JACK",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "KEQU",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "LEE",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "Photronics schedules results before the Dec 9 U.S. open."
+      "description": "Issuer expects to publish preliminary quarterly results before the December 10 open."
     },
     {
-      "ticker": "PPIH",
+      "ticker": "LIVE",
       "tags": [
         "Earnings Tomorrow"
-      ],
-      "description": "Perma-Pipe schedules results before the Dec 9 U.S. open."
+      ]
     },
     {
-      "ticker": "RC",
+      "ticker": "LOVE",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "MTN",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "MWH",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Mixed follow-on: 10M Class A shares at $27, $270M gross; issuer proceeds buy legacy LLC interests."
+    },
+    {
+      "ticker": "NACB",
       "tags": [
         "Corporate Action"
       ],
-      "description": "1-for-10 reverse split effective before the Dec 8 open."
+      "description": "New Nasdaq listing for the combined National Capital Bancorp following the December 8 ODNB merger, not an IPO."
     },
     {
-      "ticker": "SNPS",
+      "ticker": "ORA",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Primary follow-on: 7,117,438 new shares at $84.30, about $600M gross."
+    },
+    {
+      "ticker": "OXM",
       "tags": [
         "Earnings Today"
-      ],
-      "description": "Synopsys schedules results after the Dec 8 U.S. close."
+      ]
     },
     {
-      "ticker": "WOOF",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Petco schedules results at approximately 16:00 ET Dec 8."
-    },
-    {
-      "ticker": "YQ",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "17 Education & Technology Group schedules results after the Dec 8 U.S. close."
-    },
-    {
-      "ticker": "ZYMX",
+      "ticker": "PRZO",
       "tags": [
         "Corporate Action"
       ],
-      "description": "JBDI Class A ordinary shares trade on Nasdaq as ZYMX from Dec 8."
+      "description": "1-for-20 reverse split effective December 9 on Nasdaq."
+    },
+    {
+      "ticker": "RENT",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "SKIL",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "TGE",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-15 reverse split effective December 9 on NYSE."
+    },
+    {
+      "ticker": "TLWR",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq common-stock listing after the completed Talawar/JATT II business combination, not an IPO."
+    },
+    {
+      "ticker": "TRLN",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq symbol change from LAB following the December 8 Treeline reverse merger, not an IPO."
+    },
+    {
+      "ticker": "VRA",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
     }
   ]
 }
