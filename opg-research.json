@@ -46,6 +46,18 @@
           "description": "Greenwich reported preliminary Phase 3 FLAMINGO-01 open-label data at SABCS: one-year invasive breast cancer-free survival was 98.3% in the intent-to-treat analysis. This was not a readout of the randomized comparison."
         }
       ]
+    },
+    {
+      "cutoff_et": "08:00",
+      "tickers": [
+        {
+          "ticker": "DNTH",
+          "tags": [
+            "clinical_readout_gap_up"
+          ],
+          "description": "Dianthus reported positive randomized Phase 2 MoMeNtum data for claseprubart in multifocal motor neuropathy: grip strength improved versus placebo and 1 of 31 treated participants deteriorated clinically versus 9 of 15 on placebo. Phase 3 is planned for 2027."
+        }
+      ]
     }
   ]
 }
