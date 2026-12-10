@@ -1,197 +1,96 @@
 {
   "version": 1,
-  "session_date": "2026-12-09",
+  "session_date": "2026-12-10",
   "tickers": [
     {
-      "ticker": "ADBE",
+      "ticker": "AIFC",
       "tags": [
-        "Earnings Today"
-      ]
+        "Corporate Action"
+      ],
+      "description": "1-for-40 reverse split effective December 10 on Nasdaq; common-stock ticker unchanged."
     },
     {
-      "ticker": "ARXS",
+      "ticker": "AOMC",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq successor to OMEX after December 9 merger; December 10 name, ticker and CUSIP change, not an IPO."
+    },
+    {
+      "ticker": "CLDX",
       "tags": [
         "Pricing"
       ],
-      "description": "Secondary follow-on: 17,110,011 selling-holder shares, including 3,846,153 for issuer repurchase at $50.18; $52 public price."
+      "description": "Primary follow-on: 8.95M new common shares at $28.00, $250.6M gross; expected December 11 settlement."
     },
     {
-      "ticker": "ASPN",
+      "ticker": "CMTL",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Issuer schedules Q1 FY2027 results for December 10 at 16:15 ET, separate from its 17:00 ET call."
+    },
+    {
+      "ticker": "JOUT",
+      "tags": [
+        "Earnings Tomorrow"
+      ]
+    },
+    {
+      "ticker": "MITK",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "NX",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PL",
+      "tags": [
+        "Earnings Today"
+      ]
+    },
+    {
+      "ticker": "PLBY",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 11M new shares at $4.10, $45.1M gross; proceeds for debt repayment and operating needs."
+      "description": "Primary registered direct: up to 11.43M shares or equivalents at $1.40, with concurrent private warrants; about $16M gross."
     },
     {
-      "ticker": "ASYS",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "ATEN",
+      "ticker": "PROK",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary registered direct: 2,857,143 new shares at $35, about $100M gross; separate from the December 3 offering."
+      "description": "Primary underwritten and concurrent registered direct offerings: 88,961,862 new Class A shares at $1.18, about $105M gross."
     },
     {
-      "ticker": "AVGO",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "BIRK",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "BLNK",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Now trades under the Blink Energy name; ticker unchanged. Reverse split scheduled separately for December 11."
-    },
-    {
-      "ticker": "CIEN",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "CULP",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "DAKT",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "DLHC",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "DLTH",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "JACK",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "KEQU",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "LEE",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "Issuer expects to publish preliminary quarterly results before the December 10 open."
-    },
-    {
-      "ticker": "LIVE",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "LOVE",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "MTN",
-      "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "MWH",
+      "ticker": "RANI",
       "tags": [
         "Pricing"
       ],
-      "description": "Mixed follow-on: 10M Class A shares at $27, $270M gross; issuer proceeds buy legacy LLC interests."
+      "description": "Primary registered direct: 56.04M new Class A shares at $0.571 plus 5.25M pre-funded warrants; about $35M gross."
     },
     {
-      "ticker": "NACB",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "New Nasdaq listing for the combined National Capital Bancorp following the December 8 ODNB merger, not an IPO."
-    },
-    {
-      "ticker": "ORA",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Primary follow-on: 7,117,438 new shares at $84.30, about $600M gross."
-    },
-    {
-      "ticker": "OXM",
+      "ticker": "RH",
       "tags": [
         "Earnings Today"
       ]
     },
     {
-      "ticker": "PRZO",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-20 reverse split effective December 9 on Nasdaq."
-    },
-    {
-      "ticker": "RENT",
-      "tags": [
-        "Earnings Tomorrow"
-      ]
-    },
-    {
-      "ticker": "SKIL",
+      "ticker": "SFIX",
       "tags": [
         "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "TGE",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-15 reverse split effective December 9 on NYSE."
-    },
-    {
-      "ticker": "TLWR",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq common-stock listing after the completed Talawar/JATT II business combination, not an IPO."
-    },
-    {
-      "ticker": "TRLN",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq symbol change from LAB following the December 8 Treeline reverse merger, not an IPO."
-    },
-    {
-      "ticker": "VRA",
-      "tags": [
-        "Earnings Tomorrow"
       ]
     }
   ]
