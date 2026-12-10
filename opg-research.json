@@ -1,63 +1,10 @@
 {
   "version": 1,
-  "session_date": "2026-12-09",
+  "session_date": "2026-12-10",
   "updates": [
     {
       "cutoff_et": "06:00",
-      "tickers": [
-        {
-          "ticker": "MOD",
-          "tags": [
-            "cash_merger"
-          ],
-          "description": "Samsung agreed to acquire Modexus for $267.35 per share in cash, about $14.5B in equity value, with no financing condition and an expected mid-2027 close subject to approvals."
-        },
-        {
-          "ticker": "ORA",
-          "tags": [
-            "pricing"
-          ],
-          "description": "Ormat priced an upsized issuer offering of 7,117,438 shares at $84.30, about $600M gross, after announcing a geothermal development agreement with Oriah."
-        },
-        {
-          "ticker": "MWH",
-          "tags": [
-            "pricing"
-          ],
-          "description": "SOLV Energy priced 10M shares at $27: 5.24M selling-holder shares and 4.76M new shares whose proceeds will buy existing holders' LLC interests."
-        }
-      ]
-    },
-    {
-      "cutoff_et": "07:00",
-      "tickers": [
-        {
-          "ticker": "IONS",
-          "tags": [
-            "clinical_readout_gap_up"
-          ],
-          "description": "Ionis and Otsuka disclosed additional Phase 3 FUSION results for ulefnersen in FUS-ALS, including a 72% relative risk reduction on a key composite secondary endpoint versus placebo. The positive topline result was previously reported in September."
-        },
-        {
-          "ticker": "GLSI",
-          "tags": [
-            "clinical_readout_gap_up"
-          ],
-          "description": "Greenwich reported preliminary Phase 3 FLAMINGO-01 open-label data at SABCS: one-year invasive breast cancer-free survival was 98.3% in the intent-to-treat analysis. This was not a readout of the randomized comparison."
-        }
-      ]
-    },
-    {
-      "cutoff_et": "08:00",
-      "tickers": [
-        {
-          "ticker": "DNTH",
-          "tags": [
-            "clinical_readout_gap_up"
-          ],
-          "description": "Dianthus reported positive randomized Phase 2 MoMeNtum data for claseprubart in multifocal motor neuropathy: grip strength improved versus placebo and 1 of 31 treated participants deteriorated clinically versus 9 of 15 on placebo. Phase 3 is planned for 2027."
-        }
-      ]
+      "tickers": []
     }
   ]
 }
