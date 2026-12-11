@@ -1,97 +1,153 @@
 {
   "version": 1,
-  "session_date": "2026-12-10",
+  "session_date": "2026-12-11",
   "tickers": [
     {
-      "ticker": "AIFC",
+      "ticker": "ANT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell fast entry: Russell 1000, Top 200 and Small Cap Completeness after the December 11 close; not Russell 2000."
+    },
+    {
+      "ticker": "BLNK",
       "tags": [
         "Corporate Action"
       ],
-      "description": "1-for-40 reverse split effective December 10 on Nasdaq; common-stock ticker unchanged."
+      "description": "Nasdaq 1-for-30 reverse split on December 11; common-stock ticker unchanged."
     },
     {
-      "ticker": "AOMC",
+      "ticker": "CETX",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq successor to OMEX after December 9 merger; December 10 name, ticker and CUSIP change, not an IPO."
+      "description": "Nasdaq 1-for-6 reverse split on December 11; common-stock ticker unchanged."
     },
     {
-      "ticker": "CLDX",
+      "ticker": "CYPH",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq 1-for-10 reverse split on December 11; common-stock ticker unchanged."
+    },
+    {
+      "ticker": "DNTH",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 8.95M new common shares at $28.00, $250.6M gross; expected December 11 settlement."
+      "description": "Primary follow-on priced December 10 at 21:21 ET: 3,888,889 new shares at $90.00, about $350M gross."
     },
     {
-      "ticker": "CMTL",
+      "ticker": "FER",
       "tags": [
-        "Earnings Today"
-      ]
-    },
-    {
-      "ticker": "COST",
-      "tags": [
-        "Earnings Today"
+        "Index Change"
       ],
-      "description": "Issuer schedules Q1 FY2027 results for December 10 at 16:15 ET, separate from its 17:00 ET call."
+      "description": "FTSE Russell lists Ferrovial as a scheduled Russell 1000 addition after today's close; final weights not verified."
     },
     {
-      "ticker": "JOUT",
+      "ticker": "GLAS",
       "tags": [
-        "Earnings Tomorrow"
-      ]
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
     },
     {
-      "ticker": "MITK",
+      "ticker": "HPAI",
       "tags": [
-        "Earnings Today"
-      ]
+        "Corporate Action"
+      ],
+      "description": "Nasdaq 1-for-20 reverse split of ordinary shares on December 11; ticker unchanged."
     },
     {
-      "ticker": "NX",
+      "ticker": "JDZG",
       "tags": [
-        "Earnings Today"
-      ]
+        "Corporate Action"
+      ],
+      "description": "Issuer schedules 1-for-20 consolidation of Nasdaq-listed Class A ordinary shares for December 11 trading; ticker unchanged."
     },
     {
-      "ticker": "PL",
+      "ticker": "LIFE",
       "tags": [
-        "Earnings Today"
-      ]
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 3000 inclusion after today's close."
     },
     {
-      "ticker": "PLBY",
+      "ticker": "MBX",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary registered direct: up to 11.43M shares or equivalents at $1.40, with concurrent private warrants; about $16M gross."
+      "description": "Primary follow-on priced December 10 at 21:09 ET: 5,265,000 new shares at $76.00, about $400.1M gross."
     },
     {
-      "ticker": "PROK",
+      "ticker": "MYSZ",
       "tags": [
-        "Pricing"
+        "Corporate Action"
       ],
-      "description": "Primary underwritten and concurrent registered direct offerings: 88,961,862 new Class A shares at $1.18, about $105M gross."
+      "description": "Nasdaq 1-for-2.65 reverse split on December 11; common-stock ticker unchanged."
     },
     {
-      "ticker": "RANI",
+      "ticker": "NXPI",
       "tags": [
-        "Pricing"
+        "Index Change"
       ],
-      "description": "Primary registered direct: 56.04M new Class A shares at $0.571 plus 5.25M pre-funded warrants; about $35M gross."
+      "description": "FTSE Russell lists NXP as a scheduled Russell 1000 addition after today's close; final weights not verified."
     },
     {
-      "ticker": "RH",
+      "ticker": "SHOP",
       "tags": [
-        "Earnings Today"
-      ]
+        "Index Change"
+      ],
+      "description": "FTSE Russell lists Shopify as a scheduled Russell 1000 addition after today's close; final weights not verified."
     },
     {
-      "ticker": "SFIX",
+      "ticker": "SWRD",
       "tags": [
-        "Earnings Today"
-      ]
+        "Index Change"
+      ],
+      "description": "Issuer filing and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+    },
+    {
+      "ticker": "TEVA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell lists Teva as a scheduled Russell 1000 addition after today's close; final weights not verified."
+    },
+    {
+      "ticker": "TRLV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+    },
+    {
+      "ticker": "TTRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+    },
+    {
+      "ticker": "UROY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+    },
+    {
+      "ticker": "VOGX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "Issuer and latest public FTSE Russell rosters show scheduled Russell 2000, Russell 3000 and Russell Microcap inclusion after today's close."
+    },
+    {
+      "ticker": "WCN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell lists Waste Connections as a scheduled Russell 1000 addition after today's close; final weights not verified."
     }
   ]
 }
