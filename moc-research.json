@@ -3,11 +3,410 @@
   "session_date": "2026-12-11",
   "tickers": [
     {
+      "ticker": "AAME",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "AARD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ABOS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "ABSI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ACCV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "ACTU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ADRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "AEI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "AER",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "AERT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "AEYE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "AIAI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "AIFF",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "AIRS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "AKBA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "ALDX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ALGS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ALIT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "ALM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 1000 to Russell 2000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "AMOD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "AMRO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "AMTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "AMWL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "ANGX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "ANNA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
       "ticker": "ANT",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell fast entry: Russell 1000, Top 200 and Small Cap Completeness after the December 11 close; not Russell 2000."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell fast entry: Russell 1000, Top 200 and Small Cap Completeness after the December 11 close; not Russell 2000."
+    },
+    {
+      "ticker": "AOMC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "AOUT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "APLM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "AREC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "ASBH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "ASPE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "ASST",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ASTI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ATOM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "ATOS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ATTO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "AUC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "AVAH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "AVXL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "BAER",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BAFN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BBGI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BBOT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "BBTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "BCG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BDSX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BDTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "BEAT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BEEM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BENF",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BGIN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "BGL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BGS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "BHR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "BIRD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BLLN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BLNE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
     },
     {
       "ticker": "BLNK",
@@ -17,6 +416,132 @@
       "description": "Nasdaq 1-for-30 reverse split on December 11; common-stock ticker unchanged."
     },
     {
+      "ticker": "BLSM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "BMEA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BNAI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "BNC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BOOM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BRFH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BRVE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BSET",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "BTGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "BYND",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "BYSI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "BZAI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "CABO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap addition."
+    },
+    {
+      "ticker": "CANG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "CDNA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CDXS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "CENN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "CEPL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
       "ticker": "CETX",
       "tags": [
         "Corporate Action"
@@ -24,11 +549,250 @@
       "description": "Nasdaq 1-for-6 reverse split on December 11; common-stock ticker unchanged."
     },
     {
+      "ticker": "CGTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CHGG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CHRN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CHRS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "CIRC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CLAR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "CLNE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "CMPX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "CNL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "CNSY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CNTB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "CNTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "CNTY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CNXU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "COCH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "COOK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "CRBP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "CRBU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "CRDF",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CREX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CRGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CRVO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "CSHR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "CTY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "CUE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "CVGI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "CVRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "CVV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
       "ticker": "CYPH",
       "tags": [
-        "Corporate Action"
+        "Corporate Action",
+        "Index Change"
       ],
-      "description": "Nasdaq 1-for-10 reverse split on December 11; common-stock ticker unchanged."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition. Nasdaq 1-for-10 reverse split on December 11; common-stock ticker unchanged."
+    },
+    {
+      "ticker": "DARE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "DCOM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "DERM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "DH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "DHX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "DLTH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
     },
     {
       "ticker": "DNTH",
@@ -38,18 +802,333 @@
       "description": "Primary follow-on priced December 10 at 21:21 ET: 3,888,889 new shares at $90.00, about $350M gross."
     },
     {
+      "ticker": "DOUG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "DRIO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "EEFT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 1000 to Russell 2000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "EHTH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ELOX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "ELTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "ELUT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ELWT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "EML",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "EQPT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "ESLA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ETRA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "ETS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "EU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "EXFY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "EYPT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "FAC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "FATE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
       "ticker": "FER",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell lists Ferrovial as a scheduled Russell 1000 addition after today's close; final weights not verified."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell also names it as a scheduled Russell 1000 addition."
+    },
+    {
+      "ticker": "FGC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FHTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "FIRY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "FISN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "FKWL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FLD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FLNA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FNWD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "FORR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "FOXX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FRVO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 1000 to Russell 2000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "FTCI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "FTH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "GAME",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "GBC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "GDC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "GIFT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
     },
     {
       "ticker": "GLAS",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "GLOO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "GMHS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "GOGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "GOSS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "GRDX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "GRML",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "HBIO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "HIT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "HIVE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "HOFT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
     },
     {
       "ticker": "HPAI",
@@ -59,6 +1138,97 @@
       "description": "Nasdaq 1-for-20 reverse split of ordinary shares on December 11; ticker unchanged."
     },
     {
+      "ticker": "HRTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "HYNE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "HYPR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "IAM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "IBIO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "IDN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "IDT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "IMSR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "INDP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "INSE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "INSG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "IRLA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "IVVD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
       "ticker": "JDZG",
       "tags": [
         "Corporate Action"
@@ -66,18 +1236,299 @@
       "description": "Issuer schedules 1-for-20 consolidation of Nasdaq-listed Class A ordinary shares for December 11 trading; ticker unchanged."
     },
     {
+      "ticker": "KDK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "KLC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "KPLT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "KRMD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "KRSA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "KSCP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "KTCC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "KVHI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "LCU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "LDI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "LEE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LENZ",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LFMD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LFT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
       "ticker": "LIFE",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "LIND",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "LIVE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "LNZA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LSBK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "LTGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "LUCD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "LVWR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "LYCA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "LYNX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "MAMO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
     },
     {
       "ticker": "MBX",
       "tags": [
-        "Pricing"
+        "Pricing",
+        "Index Change"
       ],
-      "description": "Primary follow-on priced December 10 at 21:09 ET: 5,265,000 new shares at $76.00, about $400.1M gross."
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion. Primary follow-on priced December 10 at 21:09 ET: 5,265,000 new shares at $76.00, about $400.1M gross."
+    },
+    {
+      "ticker": "MCRB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "MDXH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "MGX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "MGYR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "MIRA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "MNTS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "MOBX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "MOG.A",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 2000 to Russell 1000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "MOVE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "MSGR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 1000 to Russell 2000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "MVIS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "MVST",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "MWYN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "MXCT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "MYPS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
     },
     {
       "ticker": "MYSZ",
@@ -87,67 +1538,1096 @@
       "description": "Nasdaq 1-for-2.65 reverse split on December 11; common-stock ticker unchanged."
     },
     {
+      "ticker": "NAKA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "NEGG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "NERV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "NFE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "NGEN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "NKTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "NLOP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "NMRA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "NMTC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NNBR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "NNOX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NOMA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NORD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "NPWR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "NRDY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "NRIX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NSPR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NSYS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NTRP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "NTSK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "NUCL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
       "ticker": "NXPI",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell lists NXP as a scheduled Russell 1000 addition after today's close; final weights not verified."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell also names it as a scheduled Russell 1000 addition."
+    },
+    {
+      "ticker": "NXTC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "OBX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "OCGN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "OCTV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "OEC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "OKUR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "OLN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell's published review names a scheduled migration: Russell 1000 to Russell 2000. Final size-tier roster not independently verified."
+    },
+    {
+      "ticker": "ONL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "ONMD",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "OPI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "OPRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "OPTU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "ORGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "OSS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "OUST",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PAL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "PAVM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PBAM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "PDSB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "PENG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PEPG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "PETS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PGEN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PGY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "PLBY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "PLRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PLSE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PLYX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "PNBK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PPSI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PRCH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PROP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PRTS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "PS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "PSFE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "PTN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PURR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "PUSA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "PYXS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "QMCO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "QMLS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "QNBC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "QSI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "QTRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "QTTB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "QVCG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "RAIL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "RAVE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "RCBC",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "RCEL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "RDI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "RDZN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "RENT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "RFIL",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "RNTX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "RNXT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "RRGB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "RTB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "RTSN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "SAMG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "SBFG",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "SCLX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SCYX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "SEAT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SES",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "SHIM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
     },
     {
       "ticker": "SHOP",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell lists Shopify as a scheduled Russell 1000 addition after today's close; final weights not verified."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell also names it as a scheduled Russell 1000 addition."
+    },
+    {
+      "ticker": "SIDU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "SION",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "SKIN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "SLNH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "SLS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SLSN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SMID",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "SPRB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "SPRU",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SPRY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "SPWR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SRFM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "SSTK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "STEM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "STIM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
     },
     {
       "ticker": "SWRD",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer filing and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "SYM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "TAOX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "TCRX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "TCX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "TENX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
     },
     {
       "ticker": "TEVA",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell lists Teva as a scheduled Russell 1000 addition after today's close; final weights not verified."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell also names it as a scheduled Russell 1000 addition."
+    },
+    {
+      "ticker": "THRY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "TILE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "TLPH",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "TMCI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "TNXP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "TONX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "TOP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "TRAK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "TRAX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
     },
     {
       "ticker": "TRLV",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "TRXB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "TTGT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
     },
     {
       "ticker": "TTRX",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "TUSK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "TVGN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "TYGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "UNCY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "UP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "UPB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "UPXI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
     },
     {
       "ticker": "UROY",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell roster show scheduled Russell 2000 and Russell 3000 inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "USGO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "VATE",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "VERI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion; Russell Microcap deletion."
+    },
+    {
+      "ticker": "VIP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
     },
     {
       "ticker": "VOGX",
       "tags": [
         "Index Change"
       ],
-      "description": "Issuer and latest public FTSE Russell rosters show scheduled Russell 2000, Russell 3000 and Russell Microcap inclusion after today's close."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition. Issuer also names it as a scheduled Russell 2000 addition."
+    },
+    {
+      "ticker": "VRA",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "VRDN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "VTIX",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "VTSI",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "VWAV",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "VYGR",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "WATT",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "WCCB",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
     },
     {
       "ticker": "WCN",
       "tags": [
         "Index Change"
       ],
-      "description": "FTSE Russell lists Waste Connections as a scheduled Russell 1000 addition after today's close; final weights not verified."
+      "description": "FTSE Russell December 11 final: Russell 3000 addition. FTSE Russell also names it as a scheduled Russell 1000 addition."
+    },
+    {
+      "ticker": "WQEY",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "WSHP",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 deletion."
+    },
+    {
+      "ticker": "WW",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "XERS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "XGN",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "XOS",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
+    },
+    {
+      "ticker": "XTND",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition."
+    },
+    {
+      "ticker": "YARW",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell 3000 addition; Russell Microcap addition."
+    },
+    {
+      "ticker": "ZBIO",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap deletion."
+    },
+    {
+      "ticker": "ZSTK",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "FTSE Russell December 11 final: Russell Microcap addition."
     }
   ]
 }
