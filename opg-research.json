@@ -1,10 +1,25 @@
 {
   "version": 1,
-  "session_date": "2026-12-10",
+  "session_date": "2026-12-11",
   "updates": [
     {
       "cutoff_et": "06:00",
-      "tickers": []
+      "tickers": [
+        {
+          "ticker": "DNTH",
+          "tags": [
+            "pricing"
+          ],
+          "description": "Issuer priced 3,888,889 new shares at $90.00 (~$350M gross) after positive Phase 2 MoMeNtum results. Expected close Dec 14."
+        },
+        {
+          "ticker": "MBX",
+          "tags": [
+            "pricing"
+          ],
+          "description": "Issuer priced 5,265,000 new shares at $76.00 (~$400M gross) after positive Phase 1 MBX 4291 obesity results. Expected close Dec 14."
+        }
+      ]
     }
   ]
 }
