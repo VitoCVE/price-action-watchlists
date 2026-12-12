@@ -3,23 +3,22 @@
     "AAPL",
     "AMZN",
     "CRWD",
-    "AMD",
-    "MSFT",
     "SPOT",
     "PLTR",
-    "META",
-    "TSLA"
+    "META"
   ],
   "Losers": [
     "NVDA",
+    "AMD",
     "MU",
+    "AVGO",
     "GOOGL",
-    "AVGO"
+    "TSLA",
+    "MSFT"
   ],
   "Momentum": [
     "ANT",
-    "LSCC",
-    "PANW",
-    "NET"
+    "RBLX",
+    "SPCX"
   ]
 }
