@@ -5,6 +5,18 @@
     {
       "cutoff_et": "06:00",
       "tickers": []
+    },
+    {
+      "cutoff_et": "07:00",
+      "tickers": [
+        {
+          "ticker": "ORKA",
+          "tags": [
+            "clinical_readout_gap_up"
+          ],
+          "description": "Oruka reported Week 52 EVERLAST-A Phase 2a psoriasis results for ORKA-001 that support potential yearly dosing. Among Week 28 complete responders who had no maintenance dose, 89% still had complete clearance at Week 52. Phase 3 trials are now expected to begin in Q1 2027."
+        }
+      ]
     }
   ]
 }
