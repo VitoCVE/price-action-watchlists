@@ -73,6 +73,13 @@
       "description": "December 16 BMO, issuer-scheduled November monthly financial results."
     },
     {
+      "ticker": "PRM",
+      "tags": [
+        "Index Change"
+      ],
+      "description": "S&P SmallCap 600 addition replacing Organon, effective before the December 16 open; mapped to the December 15 close."
+    },
+    {
       "ticker": "SLTE",
       "tags": [
         "Corporate Action"
