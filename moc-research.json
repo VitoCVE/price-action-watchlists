@@ -1,132 +1,104 @@
 {
   "version": 1,
-  "session_date": "2026-12-14",
+  "session_date": "2026-12-15",
   "tickers": [
     {
-      "ticker": "ABVX",
+      "ticker": "ABM",
       "tags": [
-        "Earnings Today"
+        "Earnings Tomorrow"
       ],
-      "description": "December 14 at the U.S. close (16:00 ET), per Abivax's Q3 results calendar."
+      "description": "December 16 BMO, fiscal Q4 results."
     },
     {
-      "ticker": "AVRX",
+      "ticker": "BGL",
       "tags": [
         "Corporate Action"
       ],
-      "description": "First Nasdaq session under AVRX on December 14 after the closed NextCure–Avere merger and 1-for-3 reverse split; NXTC is not the active ticker."
+      "description": "December 15 Nasdaq 1-for-20 reverse split of Class A ordinary shares; ticker unchanged."
     },
     {
-      "ticker": "BTQ",
+      "ticker": "ERAS",
       "tags": [
         "Pricing"
       ],
-      "description": "December 14 primary registered direct: 15,748,031 new shares with one warrant per share at $1.905 per package; about US$30M gross."
+      "description": "Announced December 14 at 22:32 ET for the December 15 session: primary follow-on of 24,242,425 new shares at $16.50, about $400M gross."
     },
     {
-      "ticker": "CENN",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq 1-for-25 reverse split effective December 14; common ticker unchanged."
-    },
-    {
-      "ticker": "CSBR",
+      "ticker": "GNSS",
       "tags": [
         "Earnings Today"
       ],
-      "description": "December 14 AMC, fiscal Q2 results."
+      "description": "December 15 AMC, complete fiscal Q4 and full-year results following preliminary figures."
     },
     {
-      "ticker": "DGNX",
+      "ticker": "HEI",
       "tags": [
-        "Corporate Action"
+        "Earnings Today"
       ],
-      "description": "Nasdaq 1-for-10 reverse split effective December 14; ordinary-share ticker unchanged."
+      "description": "December 15 AMC, fiscal Q4 results; December 16 call is separate."
     },
     {
-      "ticker": "EH",
+      "ticker": "HEI.A",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "December 15 AMC, fiscal Q4 results; Class A shares."
+    },
+    {
+      "ticker": "JBL",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 15 BMO, Q3 results."
+      "description": "December 16 BMO, fiscal Q1 2027 results."
     },
     {
-      "ticker": "ELVA",
+      "ticker": "NDSN",
       "tags": [
         "Earnings Today"
       ],
-      "description": "December 14 AMC, fiscal Q4 and full-year results."
+      "description": "December 15 AMC, fiscal Q4 and full-year results."
     },
     {
-      "ticker": "FMND",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "December 14: RYET became FMND on Nasdaq after a 1-for-30 reverse split and Class A reclassification."
-    },
-    {
-      "ticker": "GMHS",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq 1-for-10 reverse split of Class A ordinary shares effective December 14; ticker unchanged."
-    },
-    {
-      "ticker": "KMTS",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 14 AMC, fiscal Q2 results."
-    },
-    {
-      "ticker": "OGI",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 15 BMO, fiscal Q4 and full-year results."
-    },
-    {
-      "ticker": "ORCL",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 14 AMC, fiscal Q2 results."
-    },
-    {
-      "ticker": "PCSA",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "First split-adjusted Nasdaq trading December 14 after a 1-for-9 reverse split."
-    },
-    {
-      "ticker": "PLAY",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 14 AMC, Q3 results."
-    },
-    {
-      "ticker": "USAR",
+      "ticker": "NEOV",
       "tags": [
         "Pricing"
       ],
-      "description": "December 14 primary registered direct: 55,350,552 new common shares at $5.42, about $300M gross; expected to settle December 15."
+      "description": "December 15 primary registered direct: 8,875,737 new shares with one warrant each at $1.69 per package, about $15M gross."
     },
     {
-      "ticker": "VNCE",
+      "ticker": "PGR",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 15 BMO, Q3 results."
+      "description": "December 16 BMO, issuer-scheduled November monthly financial results."
     },
     {
-      "ticker": "ZCMD",
+      "ticker": "SLTE",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq 1-for-83 reverse split of Class A ordinary shares effective December 14; ticker unchanged."
+      "description": "First Nasdaq session as SLTE on December 15 after Fulcrum–Slate closed December 14 and a 1-for-30 reverse split; FULC replaced."
+    },
+    {
+      "ticker": "TOUR",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 16 BMO, Q3 results."
+    },
+    {
+      "ticker": "TTC",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 16 at about 08:30 ET (BMO), fiscal Q4 and full-year results."
+    },
+    {
+      "ticker": "WOR",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "December 15 AMC, fiscal Q2 results."
     }
   ]
 }
