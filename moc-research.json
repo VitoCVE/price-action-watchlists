@@ -1,111 +1,139 @@
 {
   "version": 1,
-  "session_date": "2026-12-15",
+  "session_date": "2026-12-16",
   "tickers": [
     {
-      "ticker": "ABM",
+      "ticker": "ACN",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 16 BMO, fiscal Q4 results."
+      "description": "December 17 BMO, fiscal Q1 2027 release before the 08:00 ET call."
     },
     {
-      "ticker": "BGL",
+      "ticker": "DPU",
       "tags": [
         "Corporate Action"
       ],
-      "description": "December 15 Nasdaq 1-for-20 reverse split of Class A ordinary shares; ticker unchanged."
+      "description": "1-for-50 reverse split effective December 17; December 16 is the preceding regular close."
     },
     {
       "ticker": "ERAS",
       "tags": [
         "Pricing"
       ],
-      "description": "Announced December 14 at 22:32 ET for the December 15 session: primary follow-on of 24,242,425 new shares at $16.50, about $400M gross."
+      "description": "December 16 expected settlement of 24,242,425 new shares at $16.50; scheduled at 10:00 ET, completion not independently confirmed."
     },
     {
-      "ticker": "GNSS",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 15 AMC, complete fiscal Q4 and full-year results following preliminary figures."
-    },
-    {
-      "ticker": "HEI",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 15 AMC, fiscal Q4 results; December 16 call is separate."
-    },
-    {
-      "ticker": "HEI.A",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 15 AMC, fiscal Q4 results; Class A shares."
-    },
-    {
-      "ticker": "JBL",
+      "ticker": "FCEL",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 16 BMO, fiscal Q1 2027 results."
+      "description": "December 17 BMO, fiscal Q4 and full-year results."
     },
     {
-      "ticker": "NDSN",
+      "ticker": "FDS",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 17 BMO, fiscal Q1 2027 results."
+    },
+    {
+      "ticker": "GIS",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 17 BMO, fiscal Q2 2027 release precedes the 09:00 ET webcast."
+    },
+    {
+      "ticker": "IA",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 17 BMO, fiscal Q4 and full-year results."
+    },
+    {
+      "ticker": "KMX",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "December 17 BMO, fiscal Q3 2027 results."
+    },
+    {
+      "ticker": "LEN",
       "tags": [
         "Earnings Today"
       ],
-      "description": "December 15 AMC, fiscal Q4 and full-year results."
+      "description": "December 16 AMC, fourth-quarter and fiscal-year results."
+    },
+    {
+      "ticker": "LEN.B",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "December 16 AMC, Lennar Class B; same issuer earnings as LEN."
+    },
+    {
+      "ticker": "LIS",
+      "tags": [
+        "IPO"
+      ],
+      "description": "Non-SPAC IPO at $6 for 3.1 million common shares; Nasdaq confirmed first regular-way trade at 11:45:39 ET on December 16."
+    },
+    {
+      "ticker": "MEGL",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-100 reverse split effective December 17; December 16 is the preceding regular close."
+    },
+    {
+      "ticker": "MLKN",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "December 16 AMC, fiscal Q2 2027 results."
     },
     {
       "ticker": "NEOV",
       "tags": [
         "Pricing"
       ],
-      "description": "December 15 primary registered direct: 8,875,737 new shares with one warrant each at $1.69 per package, about $15M gross."
+      "description": "December 16 expected settlement of 8,875,737 new shares with one warrant each at $1.69 per package; completion not independently confirmed."
     },
     {
-      "ticker": "PGR",
+      "ticker": "NHP",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "REIT follow-on of 6 million direct shares and 7 million through forward sales; roughly $198.9 million assumes full physical settlement of the forwards."
+    },
+    {
+      "ticker": "NMTC",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 16 BMO, issuer-scheduled November monthly financial results."
+      "description": "December 17 BMO, fiscal Q4 and full-year results."
     },
     {
-      "ticker": "PRM",
+      "ticker": "NXL",
       "tags": [
-        "Index Change"
+        "Pricing"
       ],
-      "description": "S&P SmallCap 600 addition replacing Organon, effective before the December 16 open; mapped to the December 15 close."
+      "description": "Primary follow-on of 2,317,880 shares or equivalents with accompanying warrants at $1.51 per package, $3.5 million gross; expected close December 17."
     },
     {
-      "ticker": "SLTE",
+      "ticker": "ORKA",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Primary follow-on of 8 million new shares at $100, $800 million gross; expected to close on or about December 17."
+    },
+    {
+      "ticker": "PMAX",
       "tags": [
         "Corporate Action"
       ],
-      "description": "First Nasdaq session as SLTE on December 15 after Fulcrum–Slate closed December 14 and a 1-for-30 reverse split; FULC replaced."
-    },
-    {
-      "ticker": "TOUR",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 16 BMO, Q3 results."
-    },
-    {
-      "ticker": "TTC",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 16 at about 08:30 ET (BMO), fiscal Q4 and full-year results."
-    },
-    {
-      "ticker": "WOR",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 15 AMC, fiscal Q2 results."
+      "description": "1-for-4 reverse split effective December 17; December 16 is the preceding regular close."
     }
   ]
 }
