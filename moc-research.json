@@ -1,139 +1,132 @@
 {
   "version": 1,
-  "session_date": "2026-12-16",
+  "session_date": "2026-12-17",
   "tickers": [
     {
-      "ticker": "ACN",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 17 BMO, fiscal Q1 2027 release before the 08:00 ET call."
-    },
-    {
-      "ticker": "DPU",
+      "ticker": "AZI",
       "tags": [
         "Corporate Action"
       ],
-      "description": "1-for-50 reverse split effective December 17; December 16 is the preceding regular close."
+      "description": "1-for-50 reverse split effective Dec 18; Dec 17 is the preceding regular close."
     },
     {
-      "ticker": "ERAS",
+      "ticker": "BB",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Dec 17 AMC, fiscal Q3 2027 results scheduled for 17:30 ET."
+    },
+    {
+      "ticker": "COOT",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-80 reverse split effective Dec 18; Dec 17 is the preceding regular close."
+    },
+    {
+      "ticker": "DCX",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-5 reverse split effective Dec 18; Dec 17 is the preceding regular close."
+    },
+    {
+      "ticker": "DMRA",
       "tags": [
         "Pricing"
       ],
-      "description": "December 16 expected settlement of 24,242,425 new shares at $16.50; scheduled at 10:00 ET, completion not independently confirmed."
+      "description": "Primary follow-on priced Dec 16 after close: 8,333,334 new ordinary shares at $30, about $250M gross."
     },
     {
-      "ticker": "FCEL",
+      "ticker": "DRI",
       "tags": [
         "Earnings Tomorrow"
       ],
-      "description": "December 17 BMO, fiscal Q4 and full-year results."
+      "description": "Dec 18 BMO, fiscal Q2 2027 results."
     },
     {
-      "ticker": "FDS",
+      "ticker": "GRAL",
       "tags": [
-        "Earnings Tomorrow"
+        "Pricing"
       ],
-      "description": "December 17 BMO, fiscal Q1 2027 results."
+      "description": "Primary follow-on: 2,748,099 new shares at $91 and 1,098,901 pre-funded warrants at $90.999; about $350M gross."
     },
     {
-      "ticker": "GIS",
+      "ticker": "KOD",
       "tags": [
-        "Earnings Tomorrow"
+        "Pricing"
       ],
-      "description": "December 17 BMO, fiscal Q2 2027 release precedes the 09:00 ET webcast."
-    },
-    {
-      "ticker": "IA",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 17 BMO, fiscal Q4 and full-year results."
-    },
-    {
-      "ticker": "KMX",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 17 BMO, fiscal Q3 2027 results."
-    },
-    {
-      "ticker": "LEN",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 16 AMC, fourth-quarter and fiscal-year results."
-    },
-    {
-      "ticker": "LEN.B",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "December 16 AMC, Lennar Class B; same issuer earnings as LEN."
+      "description": "Primary follow-on priced Dec 16 after close: 3,478,261 new shares at $126, about $438.3M gross."
     },
     {
       "ticker": "LIS",
       "tags": [
         "IPO"
       ],
-      "description": "Non-SPAC IPO at $6 for 3.1 million common shares; Nasdaq confirmed first regular-way trade at 11:45:39 ET on December 16."
+      "description": "Second Nasdaq trading session after Dec 16 IPO debut; 3.1M shares priced at $6."
     },
     {
-      "ticker": "MEGL",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "1-for-100 reverse split effective December 17; December 16 is the preceding regular close."
-    },
-    {
-      "ticker": "MLKN",
+      "ticker": "NKE",
       "tags": [
         "Earnings Today"
       ],
-      "description": "December 16 AMC, fiscal Q2 2027 results."
+      "description": "Dec 17 AMC, fiscal Q2 2027 results scheduled at approximately 16:15 ET."
     },
     {
-      "ticker": "NEOV",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "December 16 expected settlement of 8,875,737 new shares with one warrant each at $1.69 per package; completion not independently confirmed."
-    },
-    {
-      "ticker": "NHP",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "REIT follow-on of 6 million direct shares and 7 million through forward sales; roughly $198.9 million assumes full physical settlement of the forwards."
-    },
-    {
-      "ticker": "NMTC",
-      "tags": [
-        "Earnings Tomorrow"
-      ],
-      "description": "December 17 BMO, fiscal Q4 and full-year results."
-    },
-    {
-      "ticker": "NXL",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Primary follow-on of 2,317,880 shares or equivalents with accompanying warrants at $1.51 per package, $3.5 million gross; expected close December 17."
-    },
-    {
-      "ticker": "ORKA",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Primary follow-on of 8 million new shares at $100, $800 million gross; expected to close on or about December 17."
-    },
-    {
-      "ticker": "PMAX",
+      "ticker": "RUBI",
       "tags": [
         "Corporate Action"
       ],
-      "description": "1-for-4 reverse split effective December 17; December 16 is the preceding regular close."
+      "description": "1-for-84.9 reverse split effective Dec 18; Dec 17 is the preceding regular close."
+    },
+    {
+      "ticker": "SYY",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Sysco Holdings succeeds Sysco Corporation on NYSE after the completed Jetro deal, one-for-one under the same ticker with new CUSIP 87184T101."
+    },
+    {
+      "ticker": "TARA",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Primary follow-on priced Dec 16 after close: 27.00M new shares and 9.60M pre-funded warrants with accompanying common warrants, about $75M gross."
+    },
+    {
+      "ticker": "TE",
+      "tags": [
+        "Pricing"
+      ],
+      "description": "Primary public offering: 52.57M common shares at $1.08 and 21.74M pre-funded warrants at $1.07, each with two common warrants; issuer estimates $80.25M gross."
+    },
+    {
+      "ticker": "WFF",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-10 reverse split effective Dec 18; Dec 17 is the preceding regular close."
+    },
+    {
+      "ticker": "WGO",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Dec 18 BMO, fiscal Q1 2027 results."
+    },
+    {
+      "ticker": "ZNB",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-8 reverse split effective Dec 18; Dec 17 is the preceding regular close."
+    },
+    {
+      "ticker": "ZYN",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "1-for-12 reverse split effective Dec 18; Dec 17 is the preceding regular close."
     }
   ]
 }
