@@ -1,804 +1,111 @@
 {
   "version": 1,
-  "session_date": "2026-12-18",
+  "session_date": "2026-12-21",
   "tickers": [
-    {
-      "ticker": "AAT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "ADAM",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "AGNT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "ALNY",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 deletion. Nasdaq-100 Equal Weighted (NDXE) deletion; Nasdaq-100 Ex-Tech Sector (NDXX) deletion under its NDX removal rule. Effective before the December 21 open."
-    },
-    {
-      "ticker": "ANT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 Fast Entry; separate FTSE GEIS Fast Entry. Nasdaq-100 Equal Weighted (NDXE) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "APVO",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-9 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "ARE",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P 500 deletion; S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "AVO",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly and full-year results released December 17 after the close."
-    },
-    {
-      "ticker": "BB",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 17 after the close."
-    },
-    {
-      "ticker": "BBDC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "BCSF",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "BEN",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "BFS",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "BMGL",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-10 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "BNL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
     {
       "ticker": "BOLD",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Serapha merger and previously announced private financing closed; BOLD is expected to trade pre-split through December 21, with AATD expected December 22."
+      "description": "$2.25 special dividend ex and due-bill redemption Dec 21 on pre-split BOLD; Nasdaq switches to AATD after a 1-for-30 reverse split effective Dec 22."
     },
     {
-      "ticker": "BTTC",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-11 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "CCAP",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CCL",
+      "ticker": "EBF",
       "tags": [
         "Earnings Today"
       ],
-      "description": "Quarterly and full-year results released December 18 before the open."
-    },
-    {
-      "ticker": "CDNA",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CDT",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-80 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "CHYM",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CIM",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CION",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "COIN",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Capital Markets Index (KSX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "COLB",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "COLD",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 addition. KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CRWV",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 deletion. Nasdaq-100 Equal Weighted (NDXE) deletion; Nasdaq-100 Technology Sector (NDXT) deletion under its NDX removal rule. Effective before the December 21 open."
-    },
-    {
-      "ticker": "CSPI",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Issuer scheduled quarterly and fiscal-year results before the December 18 open; actual release time not verified."
-    },
-    {
-      "ticker": "DRI",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 18 before the open."
-    },
-    {
-      "ticker": "DXCM",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 deletion. Nasdaq-100 Equal Weighted (NDXE) deletion; Nasdaq-100 Ex-Tech Sector (NDXX) deletion under its NDX removal rule. Effective before the December 21 open."
-    },
-    {
-      "ticker": "EEFT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "EFC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
+      "description": "Released Dec 21 before the open; diluted EPS $0.39 vs $0.42 a year ago, and gross margin 30.4% vs 31.9%."
     },
     {
       "ticker": "ELDN",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: $110 million gross, with common and pre-funded packages plus accompanying warrants."
+      "description": "Dec 21 expected closing of a $110M primary follow-on: $1.25 common-share package or $1.249 pre-funded package, each with accompanying warrants."
     },
     {
-      "ticker": "EPR",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FEDU",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Half-year results released December 18 before the open."
-    },
-    {
-      "ticker": "FIGR",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 addition. KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FMC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FMNB",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FNF",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FVR",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "FWDI",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Preliminary quarterly and fiscal-year results released December 17 after the close."
-    },
-    {
-      "ticker": "GLXY",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "GM",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 addition. Nasdaq-100 Equal Weighted (NDXE) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "GTIM",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly and fiscal-year results released December 17 after the close."
-    },
-    {
-      "ticker": "GTX",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "HERE",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 18 before the open."
-    },
-    {
-      "ticker": "HLT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 addition. Nasdaq-100 Equal Weighted (NDXE) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "HUT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "ILPT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "IZM",
+      "ticker": "FRGT",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq announced a 1-for-2 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
+      "description": "Nasdaq 4-for-15 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
     },
     {
-      "ticker": "JBGS",
+      "ticker": "IMTE",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Nasdaq 1-for-6 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
+    },
+    {
+      "ticker": "KBR",
       "tags": [
         "Index Change"
       ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "KBDC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "KLAR",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "KMB",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 addition. Nasdaq-100 Equal Weighted (NDXE) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "KOP",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "KRC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "LAND",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "LAZ",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Capital Markets Index (KSX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "LFS",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Preliminary nine-month results released December 18 before the open."
+      "description": "Leaves S&P MidCap 400 and enters S&P SmallCap 600 before the Dec 22 open; both legs map to the Dec 21 close."
     },
     {
       "ticker": "LIS",
       "tags": [
         "IPO"
       ],
-      "description": "Third regular trading session after the December 16 debut; IPO of 3.1 million shares at $6."
+      "description": "Day 4 of the first five regular trading sessions after the Dec 16 Nasdaq IPO debut; 3.1M shares at $6."
     },
     {
-      "ticker": "LNC",
+      "ticker": "MIAX",
       "tags": [
         "Index Change"
       ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
+      "description": "S&P SmallCap 600 addition effective before the Dec 22 open, mapped to the Dec 21 closing auction."
     },
     {
-      "ticker": "LNG",
+      "ticker": "MITT",
       "tags": [
-        "Index Change"
+        "Merger Closing"
       ],
-      "description": "S&P 500 addition. Effective before the December 21 open."
+      "description": "NYSE-listed acquirer completed the cash-and-stock purchase of CHMI on Dec 21; consideration was 0.3063 MITT shares and $0.93 cash per CHMI share."
     },
     {
-      "ticker": "LTH",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P MidCap 400 addition; S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MAIR",
+      "ticker": "NTZ",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Completed the previously announced cash acquisition of ebm-papst; the target was privately held."
+      "description": "NYSE ADS trading resumed under NTZ on Dec 21 after NYSE Regulation withdrew its delisting determination; not a new listing."
     },
     {
-      "ticker": "MCHP",
+      "ticker": "PAYX",
       "tags": [
-        "Index Change"
+        "Earnings Tomorrow"
       ],
-      "description": "Nasdaq-100 deletion. Nasdaq-100 Equal Weighted (NDXE) deletion; Nasdaq-100 Technology Sector (NDXT) deletion under its NDX removal rule. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MDLN",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 addition. Nasdaq-100 Equal Weighted (NDXE) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MFIC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MGNI",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MOS",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P 500 deletion; S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MSDL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "MTEK",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-15 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "MU",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 17 after the close."
-    },
-    {
-      "ticker": "NAVI",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "NKE",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 17 after the close."
-    },
-    {
-      "ticker": "ODFL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "Nasdaq-100 deletion. Nasdaq-100 Equal Weighted (NDXE) deletion; Nasdaq-100 Ex-Tech Sector (NDXX) deletion under its NDX removal rule. Effective before the December 21 open."
-    },
-    {
-      "ticker": "OLB",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-25 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "ORC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "OTF",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "PAY",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "PAYO",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "PEBO",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "PNNT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
+      "description": "Issuer scheduled fiscal Q2 results for Dec 22 before the open."
     },
     {
       "ticker": "PRLD",
       "tags": [
         "Pricing"
       ],
-      "description": "Primary follow-on: 8.75 million common shares at $4, approximately $35 million gross."
+      "description": "Dec 21 expected closing of a ~$35M primary follow-on: 6.25M common shares at $4 and 2.50M pre-funded warrants at $3.9999."
     },
     {
-      "ticker": "PRU",
+      "ticker": "RFIL",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Issuer scheduled fiscal Q4 and FY2026 results for Dec 21 after the close, assigned to the Dec 22 trading session."
+    },
+    {
+      "ticker": "SSNC",
       "tags": [
         "Index Change"
       ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
+      "description": "S&P MidCap 400 addition effective before the Dec 22 open, mapped to the Dec 21 closing auction."
     },
     {
-      "ticker": "PSTL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "PWCM",
+      "ticker": "ZBAO",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq announced a 1-for-6 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "QDEL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "QNME",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-50 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "QTWO",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "RELY",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "RETO",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-50 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "ROIV",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P 500 addition; S&P MidCap 400 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "RWT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "SAFE",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "SCHL",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 17 after the close."
-    },
-    {
-      "ticker": "SEZL",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "SLG",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "STC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "STWD",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "SXTC",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-25 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "TCPC",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "TGTX",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P MidCap 400 addition; S&P SmallCap 600 deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "TKLF",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Half-year results released December 18 before the open."
-    },
-    {
-      "ticker": "TPG",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Capital Markets Index (KSX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "TRNR",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Nasdaq announced a 1-for-22 reverse split effective for Monday, December 21 trading; the December 18 auction is pre-split."
-    },
-    {
-      "ticker": "TRTX",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "UHT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Premium Yield Equity REIT Index (KYX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "UPST",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "VRTS",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Sector Dividend Yield Index (KDX) addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "WGO",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Quarterly results released December 18 before the open."
-    },
-    {
-      "ticker": "WHR",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "S&P MidCap 400 deletion; S&P SmallCap 600 addition. Effective before the December 21 open."
-    },
-    {
-      "ticker": "WT",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) deletion. Effective before the December 21 open."
-    },
-    {
-      "ticker": "WULF",
-      "tags": [
-        "Index Change"
-      ],
-      "description": "KBW Nasdaq Financial Technology Index (KFTX) addition. Effective before the December 21 open."
+      "description": "Nasdaq 1-for-30 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
     }
   ]
 }
