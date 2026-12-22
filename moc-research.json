@@ -1,111 +1,83 @@
 {
   "version": 1,
-  "session_date": "2026-12-21",
+  "session_date": "2026-12-22",
   "tickers": [
     {
-      "ticker": "BOLD",
+      "ticker": "AATD",
       "tags": [
         "Corporate Action"
       ],
-      "description": "$2.25 special dividend ex and due-bill redemption Dec 21 on pre-split BOLD; Nasdaq switches to AATD after a 1-for-30 reverse split effective Dec 22."
+      "description": "Former BOLD starts trading as AATD on Dec 22 after a 1-for-30 reverse split and name/CUSIP change."
     },
     {
-      "ticker": "EBF",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Released Dec 21 before the open; diluted EPS $0.39 vs $0.42 a year ago, and gross margin 30.4% vs 31.9%."
-    },
-    {
-      "ticker": "ELDN",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Dec 21 expected closing of a $110M primary follow-on: $1.25 common-share package or $1.249 pre-funded package, each with accompanying warrants."
-    },
-    {
-      "ticker": "FRGT",
+      "ticker": "CSTE",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq 4-for-15 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
+      "description": "Nasdaq suspension is scheduled effective before the Dec 23 open after Chapter 11; Nasdaq close eligibility ends after the Dec 22 session."
     },
     {
-      "ticker": "IMTE",
+      "ticker": "ENGY",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq 1-for-6 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
+      "description": "Expion Energy changed its Nasdaq common-stock ticker from XPON to ENGY on Dec 22; CUSIP is unchanged."
     },
     {
-      "ticker": "KBR",
+      "ticker": "FLD",
       "tags": [
-        "Index Change"
+        "Corporate Action"
       ],
-      "description": "Leaves S&P MidCap 400 and enters S&P SmallCap 600 before the Dec 22 open; both legs map to the Dec 21 close."
+      "description": "1-for-25 reverse split and CUSIP change effective Dec 23; Dec 22 close is on the pre-split basis."
+    },
+    {
+      "ticker": "KBH",
+      "tags": [
+        "Earnings Tomorrow"
+      ],
+      "description": "Issuer schedules fiscal Q4 and full-year results for after the Dec 22 close, assigned to the Dec 23 session."
     },
     {
       "ticker": "LIS",
       "tags": [
         "IPO"
       ],
-      "description": "Day 4 of the first five regular trading sessions after the Dec 16 Nasdaq IPO debut; 3.1M shares at $6."
+      "description": "Day 5 after the Dec 16 Nasdaq debut; IPO sold 3.1 million shares at $6."
     },
     {
-      "ticker": "MIAX",
+      "ticker": "OMSW",
       "tags": [
-        "Index Change"
+        "Pricing"
       ],
-      "description": "S&P SmallCap 600 addition effective before the Dec 22 open, mapped to the Dec 21 closing auction."
-    },
-    {
-      "ticker": "MITT",
-      "tags": [
-        "Merger Closing"
-      ],
-      "description": "NYSE-listed acquirer completed the cash-and-stock purchase of CHMI on Dec 21; consideration was 0.3063 MITT shares and $0.93 cash per CHMI share."
-    },
-    {
-      "ticker": "NTZ",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "NYSE ADS trading resumed under NTZ on Dec 21 after NYSE Regulation withdrew its delisting determination; not a new listing."
+      "description": "Expected Dec 22 close of an approximately $8M primary registered direct offering at $0.50 per Class A share or pre-funded equivalent, with concurrent warrants."
     },
     {
       "ticker": "PAYX",
       "tags": [
-        "Earnings Tomorrow"
+        "Earnings Today"
       ],
-      "description": "Issuer scheduled fiscal Q2 results for Dec 22 before the open."
-    },
-    {
-      "ticker": "PRLD",
-      "tags": [
-        "Pricing"
-      ],
-      "description": "Dec 21 expected closing of a ~$35M primary follow-on: 6.25M common shares at $4 and 2.50M pre-funded warrants at $3.9999."
+      "description": "Released fiscal Q2 before the Dec 22 open; diluted EPS $1.13 and adjusted diluted EPS $1.30, each up 3%."
     },
     {
       "ticker": "RFIL",
       "tags": [
-        "Earnings Tomorrow"
+        "Earnings Today"
       ],
-      "description": "Issuer scheduled fiscal Q4 and FY2026 results for Dec 21 after the close, assigned to the Dec 22 trading session."
+      "description": "Released fiscal Q4 after the Dec 21 close; revenue $24.9M and adjusted diluted EPS $0.18."
     },
     {
-      "ticker": "SSNC",
+      "ticker": "SANA",
       "tags": [
-        "Index Change"
+        "Pricing"
       ],
-      "description": "S&P MidCap 400 addition effective before the Dec 22 open, mapped to the Dec 21 closing auction."
+      "description": "Expected Dec 22 close of a $100M primary registered direct offering: 29,735,314 shares at $2.26 plus 14,513,114 pre-funded warrants at $2.2599."
     },
     {
-      "ticker": "ZBAO",
+      "ticker": "XXII",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Nasdaq 1-for-30 reverse split effective for Dec 22 trading; Dec 21 auction is pre-split."
+      "description": "1-for-10 reverse split and CUSIP change effective Dec 23; Dec 22 close is on the pre-split basis."
     }
   ]
 }
