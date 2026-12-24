@@ -1,21 +1,41 @@
 {
   "version": 1,
-  "session_date": "2026-12-23",
+  "session_date": "2026-12-24",
   "tickers": [
     {
-      "ticker": "BEPC",
+      "ticker": "BEP",
       "tags": [
-        "Index Change",
         "Corporate Action"
       ],
-      "description": "Solactive removes legacy BEPC effective Dec 24 before the open. The completed Brookfield simplification exchanges each legacy BEPC share for one successor Class A share; legacy NYSE suspension is expected Dec 24."
+      "description": "Brookfield Renewable Partners Inc. Class A began trading on NYSE under BEP after the corporate simplification. Legacy BEP units and BEPC shares were exchanged 1:1 into the successor Class A shares."
     },
     {
-      "ticker": "KBH",
+      "ticker": "SMTI",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "Nasdaq expects Dec 24 to be Sanara's last trading session. The conditional MiMedx acquisition is expected before the Dec 28 open at $33 cash plus 0.4735 MDXG shares per SMTI share."
+    },
+    {
+      "ticker": "CCTG",
       "tags": [
         "Earnings Today"
       ],
-      "description": "Dec 22 after-close fiscal Q4: diluted EPS $1.07, revenue $1.54B, and homebuilding operating margin 4.7% versus 6.9%; fiscal Q1 housing gross margin guidance is 11.2%–12.8% excluding inventory charges."
+      "description": "Dec 23 after-close fiscal H1: revenue $11.6M, up 36.8%; gross margin 31.8%, up 2.6 percentage points."
+    },
+    {
+      "ticker": "DJCO",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Dec 23 after-close fiscal Q4 and full-year results: Q4 revenue $27.0M, down 5.1%; fiscal-year revenue $96.2M, up 9.7%."
+    },
+    {
+      "ticker": "GSHD",
+      "tags": [
+        "Earnings Today"
+      ],
+      "description": "Dec 23 after-close final Q3 results: revenue $110.1M, up 17%; Adjusted EPS $0.51 and adjusted EBITDA margin 30%, down 3 percentage points."
     }
   ]
 }
