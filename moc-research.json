@@ -1,41 +1,20 @@
 {
   "version": 1,
-  "session_date": "2026-12-24",
+  "session_date": "2026-12-28",
   "tickers": [
     {
-      "ticker": "BEP",
+      "ticker": "AFRI",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Brookfield Renewable Partners Inc. Class A began trading on NYSE under BEP after the corporate simplification. Legacy BEP units and BEPC shares were exchanged 1:1 into the successor Class A shares."
+      "description": "Forafric closed its $8.9M acquisition of privately held Aliscorp and issued 815,766 new ordinary shares as all-stock consideration."
     },
     {
-      "ticker": "SMTI",
+      "ticker": "MTXL",
       "tags": [
-        "Merger Closing"
+        "Corporate Action"
       ],
-      "description": "Nasdaq expects Dec 24 to be Sanara's last trading session. The conditional MiMedx acquisition is expected before the Dec 28 open at $33 cash plus 0.4735 MDXG shares per SMTI share."
-    },
-    {
-      "ticker": "CCTG",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Dec 23 after-close fiscal H1: revenue $11.6M, up 36.8%; gross margin 31.8%, up 2.6 percentage points."
-    },
-    {
-      "ticker": "DJCO",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Dec 23 after-close fiscal Q4 and full-year results: Q4 revenue $27.0M, down 5.1%; fiscal-year revenue $96.2M, up 9.7%."
-    },
-    {
-      "ticker": "GSHD",
-      "tags": [
-        "Earnings Today"
-      ],
-      "description": "Dec 23 after-close final Q3 results: revenue $110.1M, up 17%; Adjusted EPS $0.51 and adjusted EBITDA margin 30%, down 3 percentage points."
+      "description": "Eos SENOLYTIX began Nasdaq trading as MTXL after Pulmatrix's 1-for-8 reverse split and Dec 24 merger close; this is a successor listing, not an IPO."
     }
   ]
 }
