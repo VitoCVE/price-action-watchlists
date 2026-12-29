@@ -1,20 +1,13 @@
 {
   "version": 1,
-  "session_date": "2026-12-28",
+  "session_date": "2026-12-29",
   "tickers": [
     {
-      "ticker": "AFRI",
+      "ticker": "AMBX",
       "tags": [
         "Corporate Action"
       ],
-      "description": "Forafric closed its $8.9M acquisition of privately held Aliscorp and issued 815,766 new ordinary shares as all-stock consideration."
-    },
-    {
-      "ticker": "MTXL",
-      "tags": [
-        "Corporate Action"
-      ],
-      "description": "Eos SENOLYTIX began Nasdaq trading as MTXL after Pulmatrix's 1-for-8 reverse split and Dec 24 merger close; this is a successor listing, not an IPO."
+      "description": "Ambros Therapeutics began Nasdaq trading as AMBX after Werewolf Therapeutics' 1-for-16 reverse split and Dec 28 merger close. This was a successor listing, not an IPO."
     }
   ]
 }
