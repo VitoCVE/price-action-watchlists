@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "session_date": "2026-12-29",
+  "session_date": "2026-12-30",
   "tickers": [
     {
-      "ticker": "AMBX",
+      "ticker": "SHAZ",
       "tags": [
-        "Corporate Action"
+        "Pricing"
       ],
-      "description": "Ambros Therapeutics began Nasdaq trading as AMBX after Werewolf Therapeutics' 1-for-16 reverse split and Dec 28 merger close. This was a successor listing, not an IPO."
+      "description": "SharonAI priced a $330 million primary private placement at $38.14 per unit, comprising a Class A share or pre-funded warrant plus a separate five-year warrant at $61.02. Conditional closing is expected around Jan 6."
     }
   ]
 }
