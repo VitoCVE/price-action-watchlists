@@ -1,13 +1,84 @@
 {
   "version": 1,
-  "session_date": "2026-12-30",
+  "session_date": "2026-12-31",
   "tickers": [
     {
-      "ticker": "SHAZ",
+      "ticker": "IONQ",
       "tags": [
-        "Pricing"
+        "Index Change"
       ],
-      "description": "SharonAI priced a $330 million primary private placement at $38.14 per unit, comprising a Class A share or pre-funded warrant plus a separate five-year warrant at $61.02. Conditional closing is expected around Jan 6."
+      "description": "IonQ joins the S&P MidCap 400 before the Jan 4 open. The rebalance maps to the Dec 31 close."
+    },
+    {
+      "ticker": "EQH",
+      "tags": [
+        "Index Change",
+        "Merger Closing"
+      ],
+      "description": "Equitable exits the S&P MidCap 400 before the Jan 4 open. The all-stock combination with Corebridge is expected to close Jan 1; EQH converts into 1.55516 EQF shares."
+    },
+    {
+      "ticker": "CRBG",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "Corebridge and Equitable expect to close their all-stock combination Jan 1. CRBG converts into EQF common 1:1, and EQF is expected to debut on NYSE Jan 4."
+    },
+    {
+      "ticker": "HTB",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "HomeTrust expects its all-stock acquisition of Blue Ridge to close around Jan 1, subject to customary conditions; 0.086 HTB share per BRBS share."
+    },
+    {
+      "ticker": "NATL",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "NYSE lists a pending Jan 4 pre-open suspension for NCR Atleos, making Dec 31 the prospective last regular auction. Brink’s cash-and-stock terms are $30 and 0.1574 BCO share per NATL share; completion is not confirmed."
+    },
+    {
+      "ticker": "LANV",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Lanvin Group ordinary shares began trading on a 1-for-20 split-adjusted basis on NYSE, under the same ticker."
+    },
+    {
+      "ticker": "TCBK",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "Nasdaq lists Dec 31 as TriCo’s anticipated last trading session. The Jan 1 all-stock closing with First Hawaiian is expected at 2.095 FHB shares per TCBK share."
+    },
+    {
+      "ticker": "FHB",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "First Hawaiian expects its all-stock TriCo acquisition to close Jan 1, issuing 2.095 FHB shares per TCBK share, subject to remaining conditions."
+    },
+    {
+      "ticker": "FNWD",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "Nasdaq lists Dec 31 as Finward’s anticipated last trading session before the Jan 1 all-stock merger; 1.35 FFBC shares per FNWD share."
+    },
+    {
+      "ticker": "FFBC",
+      "tags": [
+        "Merger Closing"
+      ],
+      "description": "First Financial expects to acquire Finward Jan 1 in an all-stock merger at 1.35 FFBC shares per FNWD share."
+    },
+    {
+      "ticker": "CRTO",
+      "tags": [
+        "Corporate Action"
+      ],
+      "description": "Criteo expects Dec 31 to be the last Nasdaq session for its Luxembourg ordinary shares before a 1:1 redomiciliation. The Delaware common is expected to begin NYSE trading Jan 4 under CRTO."
     }
   ]
 }
