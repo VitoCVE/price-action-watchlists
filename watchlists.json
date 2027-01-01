@@ -18,11 +18,11 @@
   ],
   "Momentum": [
     "ANT",
-    "ANET",
     "NET",
-    "LSCC",
+    "RBRK",
+    "S",
+    "OKTA",
     "PANW",
-    "SHOP",
     "SPCX"
   ]
 }
